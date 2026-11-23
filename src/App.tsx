@@ -69,6 +69,9 @@ function App() {
               <span>✓ Garantía de 7 días</span>
               <span>✓ Pago seguro con Hotmart</span>
             </p>
+            <p className="text-white/50 text-[11px] mt-2">
+              📄 eBook digital en PDF — recibes el acceso por correo, no se envía nada físico.
+            </p>
           </div>
 
           <div className="hidden lg:flex order-1 lg:order-2 justify-center">

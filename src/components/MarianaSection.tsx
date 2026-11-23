@@ -8,6 +8,7 @@ export default function MarianaSection() {
           <img
             src={mariana}
             alt="Mariana Solís, creadora de El Poder de lo Natural"
+            loading="lazy"
             className="w-full h-full object-cover"
           />
         </div>

@@ -34,6 +34,7 @@ export default function FinalCta() {
           <img
             src={finalBg}
             alt="Bálsamos naturales terminados en distintos frascos, listos para usar"
+            loading="lazy"
             className="w-full h-full object-cover"
           />
         </div>

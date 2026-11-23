@@ -63,6 +63,12 @@ function App() {
                 Quiero mi acceso
               </a>
             </div>
+
+            <p className="text-white/70 text-xs font-medium mt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1">
+              <span>✓ Acceso instantáneo</span>
+              <span>✓ Garantía de 7 días</span>
+              <span>✓ Pago seguro con Hotmart</span>
+            </p>
           </div>
 
           <div className="hidden lg:flex order-1 lg:order-2 justify-center">

@@ -2,7 +2,6 @@ import Navbar from './components/Navbar';
 import TiltBook from './components/TiltBook';
 import IncludesSection from './components/IncludesSection';
 import FeaturesSection from './components/FeaturesSection';
-import Testimonials from './components/Testimonials';
 import MarianaSection from './components/MarianaSection';
 import Guarantee from './components/Guarantee';
 import Pricing from './components/Pricing';
@@ -82,7 +81,6 @@ function App() {
 
       <IncludesSection />
       <FeaturesSection />
-      <Testimonials />
       <MarianaSection />
       <Guarantee />
       <Pricing />

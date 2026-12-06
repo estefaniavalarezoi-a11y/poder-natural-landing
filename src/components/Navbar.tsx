@@ -4,7 +4,6 @@ const EASE = 'cubic-bezier(0.77,0,0.175,1)';
 
 const links = [
   { label: 'Contenido', href: '#incluye' },
-  { label: 'Testimonios', href: '#testimonios' },
   { label: 'Preguntas frecuentes', href: '#faq' },
 ];
 

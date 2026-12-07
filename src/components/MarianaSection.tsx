@@ -1,4 +1,4 @@
-import mariana from '../assets/mariana.jpg';
+import balmCraft from '../assets/balm-craft.jpg';
 
 export default function MarianaSection() {
   return (
@@ -6,8 +6,8 @@ export default function MarianaSection() {
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 md:gap-16 items-center">
         <div className="rounded-2xl overflow-hidden shadow-[0_10px_30px_-12px_rgba(30,42,32,.2)] aspect-[3/4] max-w-[360px] mx-auto md:mx-0">
           <img
-            src={mariana}
-            alt="Mariana, la voz detrás de El Poder de lo Natural"
+            src={balmCraft}
+            alt="Preparación artesanal de un bálsamo natural con romero, caléndula y lavanda"
             loading="lazy"
             className="w-full h-full object-cover"
           />

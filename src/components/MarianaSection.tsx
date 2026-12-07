@@ -18,7 +18,7 @@ export default function MarianaSection() {
             Guía paso a paso
           </span>
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink mb-5">
-            Sobre Mariana
+            Sobre la guía
           </h2>
           <p className="text-ink-soft text-base md:text-lg leading-relaxed">
             Detrás de El Poder de lo Natural hay una pasión por la fitoterapia, la

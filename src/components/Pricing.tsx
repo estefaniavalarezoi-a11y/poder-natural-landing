@@ -10,7 +10,10 @@ const recap = [
 
 export default function Pricing() {
   return (
-    <section className="bg-surface-2 py-20 md:py-28 px-6">
+    <section id="precio" className="bg-surface-2 py-20 md:py-28 px-6">
+      <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-center text-balance mb-10">
+        Empieza hoy tu primer bálsamo
+      </h2>
       <div className="max-w-md mx-auto text-center bg-surface rounded-[28px] p-10 md:p-12 shadow-[0_24px_60px_-16px_rgba(30,42,32,.28)] border border-line">
         <ul className="text-left flex flex-col gap-2 mb-7">
           {recap.map((item) => (

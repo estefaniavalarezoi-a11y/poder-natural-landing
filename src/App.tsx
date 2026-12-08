@@ -8,13 +8,15 @@ import Pricing from './components/Pricing';
 import Faq from './components/Faq';
 import FinalCta from './components/FinalCta';
 import Footer from './components/Footer';
+import ForWhomSection from './components/ForWhomSection';
+import StickyCta from './components/StickyCta';
 import heroBg from './assets/hero-bg.jpg';
 import { PAY_LINK } from './lib/constants';
 
 function App() {
   return (
     <>
-      <section className="relative h-screen overflow-hidden mb-[-25px]">
+      <section id="hero" className="relative min-h-[100svh] lg:h-screen overflow-hidden mb-[-25px]">
         <img
           src={heroBg}
           alt=""
@@ -25,7 +27,7 @@ function App() {
 
         <Navbar />
 
-        <div className="relative z-10 h-full max-w-6xl mx-auto px-6 grid lg:grid-cols-2 items-end lg:items-center gap-8">
+        <div className="relative z-10 min-h-[100svh] lg:h-full max-w-6xl mx-auto px-6 pt-28 lg:pt-0 grid lg:grid-cols-2 content-end lg:content-center items-center gap-6 lg:gap-8">
           <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-left pb-12 md:pb-16 lg:pb-0">
             <h1 className="font-serif font-semibold text-4xl sm:text-5xl md:text-6xl lg:text-[64px] leading-[1.1] tracking-tight text-white text-balance">
               Crea tus propios bálsamos naturales
@@ -73,7 +75,7 @@ function App() {
             </p>
           </div>
 
-          <div className="hidden lg:flex order-1 lg:order-2 justify-center">
+          <div className="flex order-1 lg:order-2 justify-center">
             <TiltBook />
           </div>
         </div>
@@ -81,12 +83,14 @@ function App() {
 
       <IncludesSection />
       <FeaturesSection />
+      <ForWhomSection />
       <MarianaSection />
       <Guarantee />
       <Pricing />
       <Faq />
       <FinalCta />
       <Footer />
+      <StickyCta />
     </>
   );
 }

@@ -3,7 +3,7 @@ import { PAY_LINK } from '../lib/constants';
 
 export default function FinalCta() {
   return (
-    <section className="relative py-20 md:py-28 px-6 bg-gradient-to-br from-forest-dark via-forest to-forest-dark overflow-hidden">
+    <section id="empezar" className="relative py-20 md:py-28 px-6 bg-gradient-to-br from-forest-dark via-forest to-forest-dark overflow-hidden">
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
         <div className="text-center md:text-left">
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-white text-balance">

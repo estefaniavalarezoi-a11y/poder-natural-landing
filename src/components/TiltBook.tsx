@@ -28,7 +28,7 @@ export default function TiltBook() {
       >
         <div
           ref={tiltRef}
-          className="relative w-[min(70vw,300px)] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
+          className="relative w-[130px] sm:w-[180px] lg:w-[300px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
           style={{ transform: RESTING }}
         >
           <div className="absolute -inset-8 -z-10 rounded-full bg-gold/25 blur-2xl" />
@@ -43,7 +43,7 @@ export default function TiltBook() {
           </div>
         </div>
       </div>
-      <p className="mt-4 text-center text-xs italic text-white/70">
+      <p className="hidden lg:block mt-4 text-center text-xs italic text-white/70">
         ✨ Mueve el cursor sobre el libro
       </p>
     </div>

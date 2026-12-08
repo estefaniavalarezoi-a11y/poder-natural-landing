@@ -1,4 +1,4 @@
-import finalBg from '../assets/final-bg.jpg';
+import bookScene from '../assets/book-scene.jpg';
 import { PAY_LINK } from '../lib/constants';
 
 export default function FinalCta() {
@@ -30,10 +30,10 @@ export default function FinalCta() {
           <p className="text-white/50 text-xs mt-4">Garantía de 7 días · Acceso inmediato</p>
         </div>
 
-        <div className="rounded-2xl overflow-hidden shadow-[0_30px_60px_-14px_rgba(0,0,0,.45)] aspect-[16/8]">
+        <div className="rounded-2xl overflow-hidden shadow-[0_30px_60px_-14px_rgba(0,0,0,.45)] aspect-square max-w-md w-full mx-auto">
           <img
-            src={finalBg}
-            alt="Bálsamos naturales terminados en distintos frascos, listos para usar"
+            src={bookScene}
+            alt="eBook El Poder de lo Natural junto a bálsamos naturales, lavanda y romero"
             loading="lazy"
             className="w-full h-full object-cover"
           />

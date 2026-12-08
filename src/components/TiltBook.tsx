@@ -1,7 +1,7 @@
 import { useRef } from 'react';
-import cover from '../assets/cover.jpg';
+import cover from '../assets/book-3d.webp';
 
-const RESTING = 'rotateX(6deg) rotateY(-16deg)';
+const RESTING = 'rotateX(0deg) rotateY(0deg)';
 
 export default function TiltBook() {
   const tiltRef = useRef<HTMLDivElement>(null);
@@ -12,7 +12,7 @@ export default function TiltBook() {
     const rect = e.currentTarget.getBoundingClientRect();
     const px = (e.clientX - rect.left) / rect.width - 0.5;
     const py = (e.clientY - rect.top) / rect.height - 0.5;
-    el.style.transform = `rotateX(${-py * 22 + 4}deg) rotateY(${px * 28 - 8}deg)`;
+    el.style.transform = `rotateX(${-py * 12}deg) rotateY(${px * 16}deg)`;
   };
 
   const handleMouseLeave = () => {
@@ -35,7 +35,7 @@ export default function TiltBook() {
           <img
             src={cover}
             alt="El Poder de lo Natural — eBook de bálsamos naturales"
-            className="rounded-lg shadow-[0_30px_60px_-18px_rgba(0,0,0,0.55)]"
+            className="drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)]"
           />
           <div className="absolute -top-3 -right-3 rotate-6 rounded-2xl bg-gold px-3.5 py-2 text-center leading-tight text-cream shadow-lg">
             <span className="block text-[10px] font-bold line-through opacity-80">$47</span>

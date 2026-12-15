@@ -23,7 +23,7 @@ export default function Guarantee() {
           />
         </svg>
 
-        <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-gold-tint rounded-full text-gold-dark font-semibold text-xs uppercase tracking-wide mb-5">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-forest-tint rounded-full text-forest-dark font-semibold text-xs uppercase tracking-wide mb-5">
           Garantía sin riesgo
         </span>
         <h2 className="font-serif text-2xl md:text-3xl font-semibold text-ink mb-3">

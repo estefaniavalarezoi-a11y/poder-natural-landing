@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar';
 import TiltBook from './components/TiltBook';
 import IncludesSection from './components/IncludesSection';
+import BonusSection from './components/BonusSection';
 import FeaturesSection from './components/FeaturesSection';
 import MarianaSection from './components/MarianaSection';
 import Guarantee from './components/Guarantee';
@@ -32,7 +33,7 @@ function App() {
             <h1 className="font-serif font-semibold text-4xl sm:text-5xl md:text-6xl lg:text-[64px] leading-[1.1] tracking-tight text-white text-balance">
               Crea tus propios bálsamos naturales
               <br />
-              en <em className="not-italic text-gold-tint" style={{ fontStyle: 'italic' }}>7 días</em>, con tus manos.
+              en <em className="not-italic text-accent-tint" style={{ fontStyle: 'italic' }}>7 días</em>, con tus manos.
             </h1>
 
             <p className="text-white/80 text-sm md:text-base font-medium max-w-[420px] mt-6">
@@ -43,23 +44,26 @@ function App() {
             <div className="flex items-baseline gap-3 mt-6">
               <span className="text-white/60 text-sm line-through">$47 USD</span>
               <span className="font-serif text-2xl font-bold text-white">$17 USD</span>
-              <span className="text-[11px] font-bold tracking-wide text-gold-tint bg-white/10 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-bold tracking-wide text-accent-tint bg-white/10 px-2 py-0.5 rounded-full">
                 HOY
               </span>
             </div>
+            <a href="#bonos" className="mt-3 inline-flex items-center gap-2 bg-accent/90 text-white text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full hover:bg-accent transition-colors">
+              🎁 + 2 bonos gratis incluidos
+            </a>
 
             <div className="mt-6 bg-black/25 backdrop-blur-md rounded-xl flex items-center gap-4 pl-6 pr-1 py-1">
               <span className="hidden sm:block text-white text-sm font-medium">
-                20 recetas, proporciones exactas y una hoja de ruta de 7 días.
+                20 recetas + hoja de ruta de 7 días + 2 bonos gratis.
               </span>
               <span className="sm:hidden text-white text-sm font-medium">
-                20 recetas + hoja de ruta de 7 días.
+                eBook + 2 bonos gratis.
               </span>
               <a
                 href={PAY_LINK}
                 target="_blank"
                 rel="noopener"
-                className="flex-shrink-0 bg-gold text-cream text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-gold-dark transition-colors"
+                className="flex-shrink-0 bg-accent text-cream text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-accent-dark transition-colors"
               >
                 Quiero mi acceso
               </a>
@@ -82,6 +86,7 @@ function App() {
       </section>
 
       <IncludesSection />
+      <BonusSection />
       <FeaturesSection />
       <ForWhomSection />
       <MarianaSection />

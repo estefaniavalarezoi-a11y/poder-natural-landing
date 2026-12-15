@@ -11,7 +11,7 @@ export default function FinalCta() {
           </h2>
           <p className="text-white/80 text-base md:text-lg mt-5">
             Únete a quienes ya dejaron de depender de cremas industriales y empezaron a crear
-            con sus propias manos. Acceso inmediato, para siempre, con garantía de 7 días.
+            con sus propias manos. Recibes el eBook y los 2 bonos gratis al instante, con garantía de 7 días.
           </p>
 
           <div className="flex items-baseline gap-3 justify-center md:justify-start mt-7">
@@ -23,9 +23,9 @@ export default function FinalCta() {
             href={PAY_LINK}
             target="_blank"
             rel="noopener"
-            className="inline-block mt-7 bg-gold text-cream text-base font-semibold px-7 py-3.5 rounded-xl hover:bg-gold-dark transition-colors"
+            className="inline-block mt-7 bg-accent text-cream text-base font-semibold px-7 py-3.5 rounded-xl hover:bg-accent-dark transition-colors"
           >
-            👉 Quiero empezar hoy
+            👉 Quiero el eBook + 2 bonos
           </a>
           <p className="text-white/50 text-xs mt-4">Garantía de 7 días · Acceso inmediato</p>
         </div>

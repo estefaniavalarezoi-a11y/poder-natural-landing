@@ -31,15 +31,16 @@ export default function TiltBook() {
           className="relative w-[130px] sm:w-[180px] lg:w-[300px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
           style={{ transform: RESTING }}
         >
-          <div className="absolute -inset-8 -z-10 rounded-full bg-gold/25 blur-2xl" />
+          <div className="absolute -inset-8 -z-10 rounded-full bg-accent/25 blur-2xl" />
           <img
             src={cover}
             alt="El Poder de lo Natural — eBook de bálsamos naturales"
             className="drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)]"
           />
-          <div className="absolute -top-3 -right-3 rotate-6 rounded-2xl bg-gold px-3.5 py-2 text-center leading-tight text-cream shadow-lg">
+          <div className="absolute -top-3 -right-3 rotate-6 rounded-2xl bg-accent px-3.5 py-2 text-center leading-tight text-cream shadow-lg">
             <span className="block text-[10px] font-bold line-through opacity-80">$47</span>
             <span className="block text-lg font-serif font-bold">$17</span>
+            <span className="block text-[9px] font-bold uppercase tracking-wide">+2 bonos</span>
           </div>
         </div>
       </div>

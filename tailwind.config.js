@@ -21,9 +21,9 @@ export default {
         forest: '#2F6B4A',
         'forest-dark': '#204A34',
         'forest-tint': '#E4EEE6',
-        gold: '#BD7A1E',
-        'gold-dark': '#93601A',
-        'gold-tint': '#F7E9D3',
+        accent: '#C4552B',
+        'accent-dark': '#A3431F',
+        'accent-tint': '#F9E4D9',
         cream: '#FFFDF7',
       },
       keyframes: {

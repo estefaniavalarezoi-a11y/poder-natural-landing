@@ -112,7 +112,7 @@ export default function FeaturesSection() {
               href={PAY_LINK}
               target="_blank"
               rel="noopener"
-              className="inline-block bg-gold text-cream text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-gold-dark transition-colors"
+              className="inline-block bg-accent text-cream text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-accent-dark transition-colors"
             >
               Quiero mi acceso
             </a>

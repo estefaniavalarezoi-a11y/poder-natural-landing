@@ -4,6 +4,8 @@ import { PAY_LINK } from '../lib/constants';
 const recap = [
   'Recetas exactas, listas para usar',
   'Hoja de ruta de 7 días',
+  '🎁 Bono: Recetario de 10 Bálsamos Antiarrugas',
+  '🎁 Bono: Ritual de Piel con plan de 7 días',
   'Acceso instantáneo (PDF digital)',
   'Garantía incondicional de 7 días',
 ];
@@ -40,11 +42,11 @@ export default function Pricing() {
           href={PAY_LINK}
           target="_blank"
           rel="noopener"
-          className="inline-block mt-8 bg-gold text-cream text-base font-semibold px-8 py-4 rounded-xl hover:bg-gold-dark transition-colors shadow-[0_10px_30px_-8px_rgba(189,122,30,.5)]"
+          className="inline-block mt-8 bg-accent text-cream text-[15px] sm:text-base font-semibold px-6 sm:px-8 py-4 whitespace-nowrap rounded-xl hover:bg-accent-dark transition-colors shadow-[0_10px_30px_-8px_rgba(196,85,43,.5)]"
         >
-          👉 Quiero mi acceso ahora · -64% hoy
+          👉 Quiero el eBook + 2 bonos
         </a>
-        <p className="text-xs text-ink-faint mt-4">Acceso inmediato y de por vida</p>
+        <p className="text-xs text-ink-faint mt-4">-64% hoy · Acceso inmediato y de por vida</p>
         <p className="text-[11px] text-ink-faint mt-2">🔒 Pago 100% seguro, procesado por Hotmart</p>
       </div>
     </section>

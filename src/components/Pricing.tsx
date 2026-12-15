@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import { PAY_LINK } from '../lib/constants';
+import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
 
 const recap = [
   'Recetas exactas, listas para usar',
@@ -48,6 +48,7 @@ export default function Pricing() {
         </a>
         <p className="text-xs text-ink-faint mt-4">-64% hoy · Acceso inmediato y de por vida</p>
         <p className="text-[11px] text-ink-faint mt-2">🔒 Pago 100% seguro, procesado por Hotmart</p>
+        <p className="text-[11px] text-ink-faint mt-2 leading-snug">{PRICE_NOTE}</p>
       </div>
     </section>
   );

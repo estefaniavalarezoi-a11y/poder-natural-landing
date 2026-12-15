@@ -12,7 +12,7 @@ import Footer from './components/Footer';
 import ForWhomSection from './components/ForWhomSection';
 import StickyCta from './components/StickyCta';
 import heroBg from './assets/hero-bg.jpg';
-import { PAY_LINK } from './lib/constants';
+import { PAY_LINK, PRICE_NOTE } from './lib/constants';
 
 function App() {
   return (
@@ -77,6 +77,7 @@ function App() {
             <p className="text-white/50 text-[11px] mt-2">
               📄 eBook digital en PDF — recibes el acceso por correo, no se envía nada físico.
             </p>
+            <p className="text-white/50 text-[11px] mt-1 max-w-[440px]">{PRICE_NOTE}</p>
           </div>
 
           <div className="flex order-1 lg:order-2 justify-center">

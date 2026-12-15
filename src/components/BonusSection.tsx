@@ -1,6 +1,6 @@
 import { Check, Gift } from 'lucide-react';
 import bundle from '../assets/bonus-bundle.webp';
-import { PAY_LINK } from '../lib/constants';
+import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
 
 const bonuses = [
   {
@@ -89,7 +89,7 @@ export default function BonusSection() {
               </span>
             </div>
             <p className="text-[11px] text-ink-faint">
-              Los bálsamos no eliminan arrugas profundas ni reemplazan el protector solar. Contenido educativo.
+              {PRICE_NOTE} Los bálsamos no eliminan arrugas profundas ni reemplazan el protector solar. Contenido educativo.
             </p>
           </div>
         </div>

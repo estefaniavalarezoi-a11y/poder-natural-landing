@@ -1,5 +1,5 @@
 import bookScene from '../assets/book-scene.jpg';
-import { PAY_LINK } from '../lib/constants';
+import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
 
 export default function FinalCta() {
   return (
@@ -28,6 +28,7 @@ export default function FinalCta() {
             👉 Quiero el eBook + 2 bonos
           </a>
           <p className="text-white/50 text-xs mt-4">Garantía de 7 días · Acceso inmediato</p>
+          <p className="text-white/40 text-[11px] mt-2">{PRICE_NOTE}</p>
         </div>
 
         <div className="rounded-2xl overflow-hidden shadow-[0_30px_60px_-14px_rgba(0,0,0,.45)] aspect-square max-w-md w-full mx-auto">

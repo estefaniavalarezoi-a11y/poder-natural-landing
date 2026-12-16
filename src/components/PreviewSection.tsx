@@ -1,17 +1,17 @@
+import pageRuta from '../assets/page-ruta.webp';
 import pageFormula from '../assets/page-formula.webp';
-import pageUtensilios from '../assets/page-utensilios.webp';
 import pageRecetas from '../assets/page-recetas.webp';
 
 const pages = [
   {
-    src: pageFormula,
-    title: 'La fórmula base',
-    caption: 'Las proporciones de cera, manteca, aceite y esencias para empezar cualquier bálsamo.',
+    src: pageRuta,
+    title: 'Tu hoja de ruta de 7 días',
+    caption: 'Qué leer y qué preparar cada día, hasta tener tus primeros bálsamos listos.',
   },
   {
-    src: pageUtensilios,
-    title: 'Utensilios y medidas caseras',
-    caption: 'Lo que necesitas de tu propia cocina, sin equipos profesionales.',
+    src: pageFormula,
+    title: 'La técnica y la fórmula base',
+    caption: 'Cómo fundir, mezclar y verter, y las proporciones de cera, manteca, aceite y esencias.',
   },
   {
     src: pageRecetas,
@@ -32,7 +32,7 @@ export default function PreviewSection() {
             Un vistazo a lo que encontrarás dentro
           </h2>
           <p className="text-ink-soft text-base md:text-lg leading-relaxed mt-5">
-            Así se ve la guía por dentro: 60 páginas en PDF con fotos, medidas y pasos claros.
+            Así se ve la guía por dentro: 40 páginas en PDF con fotos, medidas y pasos claros.
           </p>
         </div>
 
@@ -44,6 +44,9 @@ export default function PreviewSection() {
                   src={p.src}
                   alt={`Página del eBook: ${p.title}`}
                   loading="lazy"
+                  decoding="async"
+                  width={1400}
+                  height={1980}
                   className="w-full h-auto"
                 />
               </div>

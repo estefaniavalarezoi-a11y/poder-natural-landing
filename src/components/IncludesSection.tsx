@@ -4,7 +4,7 @@ import Mark from './Mark';
 const checks = [
   'Recetas listas para usar',
   'Fórmula base y proporciones',
-  'Paso a paso claro',
+  'Hoja de ruta de 7 días',
   'Conservación y vida útil',
 ];
 

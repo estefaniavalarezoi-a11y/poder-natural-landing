@@ -30,8 +30,8 @@ export default function MarianaSection() {
             Cómo está organizada la guía
           </h2>
           <p className="text-ink-soft text-base md:text-lg leading-relaxed mb-6">
-            60 páginas en orden, de lo básico a tus primeras recetas, para que no tengas que
-            buscar nada más:
+            40 páginas en orden, de lo básico a tus primeras recetas, con una hoja de ruta de
+            7 días para recorrerla sin perderte:
           </p>
           <ol className="flex flex-col gap-3">
             {chapters.map((c, i) => (

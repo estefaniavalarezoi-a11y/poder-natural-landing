@@ -2,7 +2,7 @@ import { Check } from 'lucide-react';
 import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
 
 const recap = [
-  'eBook El Poder de lo Natural: 20 recetas',
+  'eBook El Poder de lo Natural: 20 recetas + hoja de ruta de 7 días',
   'Fórmula base, técnica y conservación',
   '🎁 Bono: Recetario de 10 Bálsamos Antiarrugas',
   '🎁 Bono: Ritual de Piel con plan de 7 días',

@@ -3,9 +3,9 @@ import Mark from './Mark';
 
 const checks = [
   'Recetas listas para usar',
-  'Proporciones exactas',
+  'Fórmula base y proporciones',
   'Paso a paso claro',
-  'Errores que debes evitar',
+  'Conservación y vida útil',
 ];
 
 export default function IncludesSection() {
@@ -17,7 +17,7 @@ export default function IncludesSection() {
         </h2>
         <p className="text-ink-soft text-base md:text-lg leading-relaxed max-w-lg mt-5">
           Una guía paso a paso para crear tus propios bálsamos naturales desde casa, con
-          ingredientes simples y resultados reales.
+          ingredientes simples y preparaciones que puedes adaptar a lo que necesitas.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
@@ -61,8 +61,8 @@ export default function IncludesSection() {
 
         <p className="font-serif text-2xl sm:text-3xl md:text-4xl leading-[1.3] font-normal text-ink">
           Esta no es una guía genérica de internet. Es un método completo, sin relleno:
-          recetas exactas, una hoja de ruta de 7 días, y todo lo que necesitas para crear tu
-          primer bálsamo esta misma semana.
+          20 recetas con medidas caseras, la técnica explicada paso a paso y todo lo que
+          necesitas para crear tu primer bálsamo esta misma semana.
         </p>
       </div>
 

@@ -9,19 +9,19 @@ const features = [
   {
     title: 'Recetas listas para usar',
     description:
-      'Nada de improvisar. Cada bálsamo trae su lista de ingredientes, proporciones exactas y los errores más comunes que debes evitar, para que el resultado te salga bien desde el primer intento.',
+      '20 recetas con sus ingredientes en medidas caseras (cucharadas y gotas) y la preparación paso a paso, para que sepas exactamente qué hacer en cada momento.',
     image: feature1,
   },
   {
-    title: 'Una hoja de ruta de 7 días',
+    title: 'Un método en orden, paso a paso',
     description:
-      'No te quedamos mirando la pantalla sin saber por dónde empezar. Cada día tiene su propia tarea clara, desde los fundamentos hasta tu primer bálsamo terminado.',
+      'No te quedarás mirando la pantalla sin saber por dónde empezar. La guía va en orden: ingredientes, fórmula base, cómo fundir, mezclar y verter, y luego las recetas.',
     image: feature2,
   },
   {
     title: 'Ingredientes accesibles, sin complicarte',
     description:
-      'Para los aceites más especializados encontrarás sustitutos fáciles de conseguir, además de un aviso de seguridad claro antes de empezar a mezclar.',
+      'Aceites, mantecas y ceras que encuentras en tiendas naturistas o en línea, medidas caseras por si no tienes balanza y un test sencillo para comprobar la pureza de tus aceites esenciales.',
     image: feature3,
   },
 ];
@@ -114,7 +114,7 @@ export default function FeaturesSection() {
               rel="noopener"
               className="inline-block bg-accent text-cream text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-accent-dark transition-colors"
             >
-              Quiero mi acceso
+              Quiero mis 3 eBooks
             </a>
           </div>
         </div>

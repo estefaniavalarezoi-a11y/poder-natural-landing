@@ -10,13 +10,12 @@ export default function FinalCta() {
             Tu primer bálsamo puede estar listo esta semana
           </h2>
           <p className="text-white/80 text-base md:text-lg mt-5">
-            Únete a quienes ya dejaron de depender de cremas industriales y empezaron a crear
-            con sus propias manos. Recibes el eBook y los 2 bonos gratis al instante, con garantía de 7 días.
+            Atrévete a crear tus primeros productos naturales con tus propias manos. Recibes el eBook y los 2 bonos gratis al instante, con garantía de 7 días.
           </p>
 
           <div className="flex items-baseline gap-3 justify-center md:justify-start mt-7">
-            <span className="text-white/50 text-base line-through">$47 USD</span>
             <span className="font-serif text-3xl font-bold text-white">$17 USD</span>
+            <span className="text-white/70 text-sm">· 3 eBooks</span>
           </div>
 
           <a
@@ -25,7 +24,7 @@ export default function FinalCta() {
             rel="noopener"
             className="inline-block mt-7 bg-accent text-cream text-base font-semibold px-7 py-3.5 rounded-xl hover:bg-accent-dark transition-colors"
           >
-            👉 Quiero el eBook + 2 bonos
+            👉 Quiero mis 3 eBooks
           </a>
           <p className="text-white/50 text-xs mt-4">Garantía de 7 días · Acceso inmediato</p>
           <p className="text-white/40 text-[11px] mt-2">{PRICE_NOTE}</p>

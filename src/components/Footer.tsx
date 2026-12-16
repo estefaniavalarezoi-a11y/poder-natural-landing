@@ -1,8 +1,33 @@
+import { SUPPORT_EMAIL } from '../lib/constants';
+
 export default function Footer() {
   return (
-    <footer id="footer" className="bg-forest-dark text-white/60 text-center py-9 px-6 text-sm">
+    <footer id="footer" className="bg-forest-dark text-white/60 text-center py-10 px-6 text-sm">
       <p className="font-serif text-white text-base mb-2">El Poder de lo Natural</p>
       <p>Por Mariana Solís · Producto digital vendido y procesado por Hotmart</p>
+
+      <div className="max-w-2xl mx-auto mt-6 grid gap-4 sm:grid-cols-3 text-left text-xs leading-relaxed">
+        <div>
+          <p className="text-white font-semibold mb-1">Soporte</p>
+          <a href={`mailto:${SUPPORT_EMAIL}`} className="underline break-all">
+            {SUPPORT_EMAIL}
+          </a>
+        </div>
+        <div>
+          <p className="text-white font-semibold mb-1">Política de reembolso</p>
+          <p>
+            Tienes 7 días desde tu compra para pedir el reembolso completo, sin preguntas. Se
+            solicita desde tu cuenta de Hotmart o escribiéndonos a soporte.
+          </p>
+        </div>
+        <div>
+          <p className="text-white font-semibold mb-1">Privacidad</p>
+          <p>
+            Los pagos y tus datos de compra los procesa Hotmart. Esta página usa el píxel de Meta
+            para medir el rendimiento de los anuncios.
+          </p>
+        </div>
+      </div>
     </footer>
   );
 }

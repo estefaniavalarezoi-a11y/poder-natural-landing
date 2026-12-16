@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: '¿Los bálsamos realmente funcionan?',
-    a: 'Sí. Están formulados con ingredientes de uso cosmético tradicional, elegidos por su aroma, textura y sensación en la piel — y tú ajustas cada receta según lo que tu piel necesita.',
+    a: 'Son preparaciones cosméticas caseras con ingredientes de uso tradicional: hidratan, suavizan y su aroma ayuda a crear un momento de calma. Puedes ajustar cada receta a tu piel. No reemplazan un tratamiento médico; si tienes una condición de salud, consulta a un profesional.',
   },
 ];
 

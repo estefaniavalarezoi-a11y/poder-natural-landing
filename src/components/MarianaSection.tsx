@@ -1,5 +1,14 @@
 import balmCraft from '../assets/balm-craft.jpg';
 
+const chapters = [
+  { t: 'Fundamentos', d: 'qué es un bálsamo y qué aporta cada ingrediente.' },
+  { t: 'Ingredientes', d: 'ceras, aceites, mantecas y esencias; utensilios y medidas caseras.' },
+  { t: 'La fórmula', d: 'proporciones base, texturas y cómo fundir, mezclar y verter.' },
+  { t: 'Recetario', d: '20 recetas: 7 para masajes y relajación, 7 de hidratación y 6 de cuidado y protección.' },
+  { t: 'Conservación', d: 'envases, vida útil y cuándo volver a preparar.' },
+  { t: 'Tu rutina', d: 'cómo usar tus bálsamos en tu día a día.' },
+];
+
 export default function MarianaSection() {
   return (
     <section className="bg-surface-2 py-20 md:py-28 px-6">
@@ -15,16 +24,27 @@ export default function MarianaSection() {
 
         <div>
           <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-forest-tint rounded-full text-forest-dark font-semibold text-xs uppercase tracking-wide mb-5">
-            Guía paso a paso
+            Por dentro
           </span>
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink mb-5">
-            Sobre la guía
+            Cómo está organizada la guía
           </h2>
-          <p className="text-ink-soft text-base md:text-lg leading-relaxed">
-            Detrás de El Poder de lo Natural hay una pasión por la fitoterapia, la
-            aromaterapia y la cosmética natural. Esta guía condensa un método claro,
-            sin vueltas, para que tú también puedas crear tus propios bálsamos desde casa.
+          <p className="text-ink-soft text-base md:text-lg leading-relaxed mb-6">
+            60 páginas en orden, de lo básico a tus primeras recetas, para que no tengas que
+            buscar nada más:
           </p>
+          <ol className="flex flex-col gap-3">
+            {chapters.map((c, i) => (
+              <li key={c.t} className="flex gap-3">
+                <span className="w-7 h-7 rounded-full bg-forest text-white text-sm font-bold flex items-center justify-center flex-shrink-0">
+                  {i + 1}
+                </span>
+                <span className="text-[15px] text-ink-soft leading-snug">
+                  <strong className="text-ink">{c.t}:</strong> {c.d}
+                </span>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </section>

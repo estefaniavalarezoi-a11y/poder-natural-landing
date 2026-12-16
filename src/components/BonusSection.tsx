@@ -81,10 +81,9 @@ export default function BonusSection() {
                 rel="noopener"
                 className="inline-block bg-accent text-white text-base font-semibold px-7 py-3.5 rounded-xl hover:bg-accent-dark transition-colors shadow-[0_10px_30px_-8px_rgba(196,85,43,.5)]"
               >
-                Quiero el eBook + 2 bonos
+                Quiero mis 3 eBooks
               </a>
               <span className="text-sm text-ink-soft">
-                <span className="line-through text-ink-faint">$47</span>{' '}
                 <strong className="text-forest-dark font-serif text-lg">$17 USD</strong> todo junto
               </span>
             </div>

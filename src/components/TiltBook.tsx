@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import cover from '../assets/book-3d.webp';
+import cover from '../assets/bundle-3d.webp';
 
 const RESTING = 'rotateX(0deg) rotateY(0deg)';
 
@@ -28,24 +28,23 @@ export default function TiltBook() {
       >
         <div
           ref={tiltRef}
-          className="relative w-[130px] sm:w-[180px] lg:w-[300px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
+          className="relative w-[300px] sm:w-[380px] lg:w-[540px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
           style={{ transform: RESTING }}
         >
-          <div className="absolute -inset-8 -z-10 rounded-full bg-accent/25 blur-2xl" />
+          <div className="absolute inset-x-4 inset-y-6 -z-10 rounded-full bg-accent/20 blur-3xl" />
           <img
             src={cover}
-            alt="El Poder de lo Natural — eBook de bálsamos naturales"
+            alt="eBook El Poder de lo Natural más 2 bonos gratis: Recetario de 10 Bálsamos Antiarrugas y Ritual de Piel"
             className="drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)]"
           />
-          <div className="absolute -top-3 -right-3 rotate-6 rounded-2xl bg-accent px-3.5 py-2 text-center leading-tight text-cream shadow-lg">
-            <span className="block text-[10px] font-bold line-through opacity-80">$47</span>
+          <div className="absolute -bottom-2 right-[8%] rotate-6 rounded-2xl bg-accent px-3.5 py-2 text-center leading-tight text-cream shadow-lg">
             <span className="block text-lg font-serif font-bold">$17</span>
-            <span className="block text-[9px] font-bold uppercase tracking-wide">+2 bonos</span>
+            <span className="block text-[9px] font-bold uppercase tracking-wide">3 eBooks</span>
           </div>
         </div>
       </div>
       <p className="hidden lg:block mt-4 text-center text-xs italic text-white/70">
-        ✨ Mueve el cursor sobre el libro
+        ✨ Mueve el cursor sobre los libros
       </p>
     </div>
   );

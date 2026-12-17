@@ -1,5 +1,5 @@
 import { Check, Gift } from 'lucide-react';
-import bundle from '../assets/bundle-3d.webp';
+import bundle from '../assets/bonus-bundle.webp';
 import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
 
 const bonuses = [
@@ -40,14 +40,14 @@ export default function BonusSection() {
         </div>
 
         <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-          <div>
+          <div className="rounded-[28px] overflow-hidden shadow-[0_30px_60px_-20px_rgba(30,42,32,.35)]">
             <img
               src={bundle}
               alt="eBook El Poder de lo Natural junto a los bonos Recetario de 10 Bálsamos Antiarrugas y Ritual de Piel"
               loading="lazy"
-              width={1180}
-              height={604}
-              className="w-full h-auto drop-shadow-[0_24px_30px_rgba(30,42,32,0.28)]"
+              width={1536}
+              height={1024}
+              className="w-full h-auto"
             />
           </div>
 

@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import Mark from './Mark';
-import feature1 from '../assets/feature-1.jpg';
-import feature2 from '../assets/feature-2.jpg';
-import feature3 from '../assets/feature-3.jpg';
+import feature1 from '../assets/feature-1.webp';
+import feature2 from '../assets/feature-2.webp';
+import feature3 from '../assets/feature-3.webp';
 import { PAY_LINK } from '../lib/constants';
 
 const features = [
@@ -139,6 +139,9 @@ export default function FeaturesSection() {
                   src={feature.image}
                   alt={feature.title}
                   loading="lazy"
+                  decoding="async"
+                  width={1600}
+                  height={900}
                   className="w-full h-full object-cover"
                 />
               </div>

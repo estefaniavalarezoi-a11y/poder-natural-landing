@@ -13,7 +13,8 @@ declare global {
 document.addEventListener('click', (e) => {
   const link = (e.target as HTMLElement)?.closest('a')
   if (link?.href === PAY_LINK) {
-    window.fbq?.('track', 'InitiateCheckout')
+    // InitiateCheckout is sent by Hotmart when the checkout loads; this only measures button clicks.
+    window.fbq?.('trackCustom', 'ClicComprar')
   }
 })
 

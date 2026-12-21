@@ -7,11 +7,19 @@ const faqs = [
   },
   {
     q: '¿Qué necesito?',
-    a: 'Ingredientes simples y accesibles que puedes encontrar en cualquier tienda naturista o en línea. El eBook incluye una lista completa.',
+    a: 'Aceites, mantecas, cera y utensilios de cocina que probablemente ya tienes. La hoja de ruta te ayuda a armar tu lista de compras antes de tu primer bálsamo.',
   },
   {
-    q: '¿Cuándo empiezo?',
-    a: 'Inmediatamente después de comprar. Recibes acceso instantáneo para descargar todo el material.',
+    q: '¿Dónde consigo los ingredientes?',
+    a: 'En tiendas naturistas, herbolarios o en línea. Si no encuentras alguno, la guía incluye una tabla de sustitutos.',
+  },
+  {
+    q: '¿Cuándo recibo los eBooks?',
+    a: 'Apenas se aprueba tu pago (con tarjeta o PayPal suele ser al instante) te llega el acceso al correo para descargar los 3 PDF.',
+  },
+  {
+    q: '¿Puedo pagar desde mi país?',
+    a: 'Sí. Puedes pagar con tarjeta de crédito o débito y PayPal; según tu país, Hotmart también muestra métodos de pago locales. El precio aparece convertido a tu moneda antes de pagar.',
   },
   {
     q: '¿Es seguro comprar?',

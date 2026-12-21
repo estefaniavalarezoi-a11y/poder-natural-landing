@@ -84,12 +84,12 @@ function App() {
         </div>
       </section>
 
-      <IncludesSection />
-      <BonusSection />
-      <FeaturesSection />
-      <PreviewSection />
       <ForWhomSection />
+      <IncludesSection />
+      <FeaturesSection />
       <MarianaSection />
+      <PreviewSection />
+      <BonusSection />
       <Guarantee />
       <Pricing />
       <Faq />

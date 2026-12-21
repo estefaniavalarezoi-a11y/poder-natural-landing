@@ -10,14 +10,21 @@ const checks = [
 
 export default function IncludesSection() {
   return (
-    <section id="incluye" className="relative z-10 bg-paper rounded-t-[25px] py-20 md:py-32 px-6">
+    <section id="incluye" className="bg-surface py-20 md:py-32 px-6">
       <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-forest-tint rounded-full text-forest-dark font-semibold text-xs uppercase tracking-wide mb-5">
+          Nuestra idea
+        </span>
         <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-balance">
-          Descubre &ldquo;El Poder de lo Natural&rdquo;
+          Por qué existe &ldquo;El Poder de lo Natural&rdquo;
         </h2>
         <p className="text-ink-soft text-base md:text-lg leading-relaxed max-w-lg mt-5">
-          Una guía paso a paso para crear tus propios bálsamos naturales desde casa, con
-          ingredientes simples y preparaciones que puedes adaptar a lo que necesitas.
+          Porque cuidarte no debería requerir un diccionario. Creamos esta guía para que
+          cualquier persona pueda hacer sus propios bálsamos en casa: con ingredientes fáciles
+          de conseguir, recetas claras y un método que te acompaña desde el primer día.
+        </p>
+        <p className="text-ink font-medium text-base md:text-lg mt-4">
+          Sin promesas milagrosas. Solo lo natural, hecho por ti.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">

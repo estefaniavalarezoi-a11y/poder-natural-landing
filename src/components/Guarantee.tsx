@@ -1,6 +1,6 @@
 export default function Guarantee() {
   return (
-    <section className="bg-surface py-20 md:py-28 px-6">
+    <section className="bg-paper py-20 md:py-28 px-6">
       <div className="max-w-xl mx-auto text-center bg-surface-2 border border-line rounded-[28px] p-10 md:p-14 shadow-[0_10px_30px_-12px_rgba(30,42,32,.15)]">
         <svg viewBox="0 0 100 100" fill="none" className="w-20 h-20 mx-auto mb-6">
           <circle cx="50" cy="50" r="46" fill="#E4EEE6" stroke="#2F6B4A" strokeWidth="2" />

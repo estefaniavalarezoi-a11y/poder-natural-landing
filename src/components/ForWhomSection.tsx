@@ -10,11 +10,11 @@ const reasons = [
 
 export default function ForWhomSection() {
   return (
-    <section className="bg-paper py-20 md:py-28 px-6">
+    <section className="relative z-10 bg-paper rounded-t-[25px] py-20 md:py-28 px-6">
       <div className="max-w-2xl mx-auto">
         <div className="text-center mb-10">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-forest-tint rounded-full text-forest-dark font-semibold text-xs uppercase tracking-wide mb-5">
-            ¿Es para ti?
+            ¿Te pasa esto?
           </span>
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-balance">
             Esta guía es para ti si…

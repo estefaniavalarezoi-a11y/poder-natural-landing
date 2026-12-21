@@ -3,7 +3,7 @@ import { useState } from 'react';
 const EASE = 'cubic-bezier(0.77,0,0.175,1)';
 
 const links = [
-  { label: 'Contenido', href: '#incluye' },
+  { label: 'Contenido', href: '#features' },
   { label: 'Preguntas frecuentes', href: '#faq' },
 ];
 

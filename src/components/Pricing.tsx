@@ -1,49 +1,68 @@
-import { Check } from 'lucide-react';
-import { PAY_LINK, PRICE_NOTE } from '../lib/constants';
+import { Check, Gift, LockKeyhole, ShieldCheck } from 'lucide-react';
+import BuyButton from './BuyButton';
+import { PRICE_NOTE } from '../lib/constants';
 
 const recap = [
-  'eBook El Poder de lo Natural: 20 recetas + hoja de ruta de 7 días',
-  'Fórmula base, técnica y conservación',
-  '🎁 Bono: Recetario de 10 Bálsamos Antiarrugas',
-  '🎁 Bono: Ritual de Piel con plan de 7 días',
-  'Acceso instantáneo (PDF digital)',
-  'Garantía incondicional de 7 días',
+  { text: 'eBook El Poder de lo Natural: 20 recetas y hoja de ruta de 7 días' },
+  { text: 'Fórmula base, técnica y conservación' },
+  { text: 'Bono: Recetario de 10 Bálsamos Antiarrugas', gift: true },
+  { text: 'Bono: Ritual de Piel con plan de 7 días', gift: true },
 ];
 
 export default function Pricing() {
   return (
-    <section id="precio" className="bg-surface-2 py-20 md:py-28 px-6">
-      <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-center text-balance mb-10">
+    <section id="precio" className="bg-paper py-14 md:py-24 px-5">
+      <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-center text-balance mb-7 md:mb-10">
         Empieza hoy tu primer bálsamo
       </h2>
-      <div className="max-w-md mx-auto text-center bg-surface rounded-[28px] p-10 md:p-12 shadow-[0_24px_60px_-16px_rgba(30,42,32,.28)] border border-line">
-        <ul className="text-left flex flex-col gap-2 mb-7">
-          {recap.map((item) => (
-            <li key={item} className="flex items-center gap-2.5 text-ink-soft text-sm font-medium">
-              <span className="w-5 h-5 rounded-full bg-forest-tint flex items-center justify-center flex-shrink-0">
-                <Check size={12} strokeWidth={3} className="text-forest-dark" />
-              </span>
-              {item}
-            </li>
-          ))}
+      <div className="max-w-md mx-auto text-center bg-surface rounded-[28px] px-6 py-8 md:p-10 shadow-[0_24px_60px_-16px_rgba(30,42,32,.28)] border border-line">
+        <ul className="text-left flex flex-col gap-3 mb-7">
+          {recap.map(({ text, gift }) => {
+            const Icon = gift ? Gift : Check;
+            return (
+              <li key={text} className="flex items-start gap-3 text-ink text-base leading-snug">
+                <Icon
+                  size={19}
+                  strokeWidth={2.5}
+                  aria-hidden="true"
+                  className={`mt-0.5 flex-shrink-0 ${gift ? 'text-accent' : 'text-forest'}`}
+                />
+                {text}
+              </li>
+            );
+          })}
         </ul>
 
-        <p className="text-[11px] uppercase tracking-widest font-semibold text-ink-faint mb-1">
-          3 eBooks · un único pago de
-        </p>
-        <p className="font-serif text-6xl font-bold text-forest-dark">$17 USD</p>
+        <p className="font-serif text-6xl font-bold text-forest-dark">$17&nbsp;USD</p>
+        <p className="text-base text-ink-soft mt-1">Un único pago por los 3 eBooks</p>
 
-        <a
-          href={PAY_LINK}
-          target="_blank"
-          rel="noopener"
-          className="inline-block mt-8 bg-accent text-cream text-[15px] sm:text-base font-semibold px-6 sm:px-8 py-4 whitespace-nowrap rounded-xl hover:bg-accent-dark transition-colors shadow-[0_10px_30px_-8px_rgba(196,85,43,.5)]"
-        >
-          👉 Quiero mis 3 eBooks
-        </a>
-        <p className="text-xs text-ink-faint mt-4">Acceso inmediato y de por vida</p>
-        <p className="text-[11px] text-ink-faint mt-2">🔒 Pago 100% seguro, procesado por Hotmart</p>
-        <p className="text-[11px] text-ink-faint mt-2 leading-snug">{PRICE_NOTE}</p>
+        <BuyButton className="w-full mt-6 px-6 py-4 text-lg" />
+
+        <p className="flex items-center justify-center gap-2 text-[15px] font-medium text-ink mt-4">
+          <LockKeyhole size={16} aria-hidden="true" className="text-forest" />
+          Pago seguro, procesado por Hotmart
+        </p>
+        <p className="text-sm text-ink-soft mt-2">
+          Al aprobarse tu pago recibes el acceso por correo, y es de por vida.
+        </p>
+        <p className="text-sm text-ink-faint mt-2 leading-snug">{PRICE_NOTE}</p>
+      </div>
+
+      <div className="max-w-md mx-auto mt-8 flex items-start gap-4 px-2">
+        <ShieldCheck
+          size={44}
+          strokeWidth={1.6}
+          aria-hidden="true"
+          className="text-forest flex-shrink-0"
+        />
+        <div>
+          <h3 className="font-serif text-xl font-semibold text-ink">
+            7 días de garantía incondicional
+          </h3>
+          <p className="text-ink-soft text-base leading-snug mt-1">
+            Si no es para ti, te devolvemos tu dinero sin preguntas.
+          </p>
+        </div>
       </div>
     </section>
   );

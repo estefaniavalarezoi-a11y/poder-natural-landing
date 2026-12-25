@@ -16,7 +16,7 @@ export default {
         'surface-2': '#EAEEE3',
         ink: '#1E2A20',
         'ink-soft': '#4B5A4E',
-        'ink-faint': '#7C8A79',
+        'ink-faint': '#5C6A5A',
         line: '#DCDFD3',
         forest: '#2F6B4A',
         'forest-dark': '#204A34',

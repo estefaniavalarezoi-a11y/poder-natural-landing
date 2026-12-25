@@ -1,39 +1,34 @@
-import bookScene from '../assets/book-scene.jpg';
-import { PAY_LINK } from '../lib/constants';
+import bookScene from '../assets/book-scene.webp';
+import BuyButton from './BuyButton';
 
 export default function FinalCta() {
   return (
-    <section id="empezar" className="relative py-20 md:py-28 px-6 bg-gradient-to-br from-forest-dark via-forest to-forest-dark overflow-hidden">
+    <section id="empezar" className="relative py-14 md:py-24 px-6 bg-gradient-to-br from-forest-dark via-forest to-forest-dark overflow-hidden">
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
         <div className="text-center md:text-left">
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-white text-balance">
             Tu primer bálsamo puede estar listo esta semana
           </h2>
-          <p className="text-white/80 text-base md:text-lg mt-5">
-            Atrévete a crear tus primeros productos naturales con tus propias manos. Recibes el eBook y los 2 bonos gratis al instante, con garantía de 7 días.
+          <p className="text-white/90 text-[17px] md:text-lg mt-4">
+            Recibes el eBook y los 2 bonos gratis por correo, con garantía de 7 días.
           </p>
 
-          <div className="flex items-baseline gap-3 justify-center md:justify-start mt-7">
+          <div className="flex items-baseline gap-3 justify-center md:justify-start mt-5">
             <span className="font-serif text-3xl font-bold text-white">$17 USD</span>
-            <span className="text-white/70 text-sm">· 3 eBooks</span>
+            <span className="text-white/85 text-base">pago único por los 3 eBooks</span>
           </div>
 
-          <a
-            href={PAY_LINK}
-            target="_blank"
-            rel="noopener"
-            className="inline-block mt-7 bg-accent text-cream text-base font-semibold px-7 py-3.5 rounded-xl hover:bg-accent-dark transition-colors"
-          >
-            👉 Quiero mis 3 eBooks
-          </a>
-          <p className="text-white/50 text-xs mt-4">Garantía de 7 días · Acceso inmediato</p>
+          <BuyButton className="mt-6 w-full sm:w-auto px-7 py-4 text-lg" />
         </div>
 
-        <div className="rounded-2xl overflow-hidden shadow-[0_30px_60px_-14px_rgba(0,0,0,.45)] aspect-square max-w-md w-full mx-auto">
+        <div className="hidden md:block rounded-2xl overflow-hidden shadow-[0_30px_60px_-14px_rgba(0,0,0,.45)] aspect-square max-w-md w-full mx-auto">
           <img
             src={bookScene}
             alt="eBook El Poder de lo Natural junto a bálsamos naturales, lavanda y romero"
             loading="lazy"
+            decoding="async"
+            width={900}
+            height={920}
             className="w-full h-full object-cover"
           />
         </div>

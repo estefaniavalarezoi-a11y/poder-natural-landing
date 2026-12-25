@@ -10,27 +10,21 @@ const reasons = [
 
 export default function ForWhomSection() {
   return (
-    <section className="relative z-10 bg-paper rounded-t-[25px] py-20 md:py-28 px-6">
-      <div className="max-w-2xl mx-auto">
-        <div className="text-center mb-10">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-forest-tint rounded-full text-forest-dark font-semibold text-xs uppercase tracking-wide mb-5">
-            ¿Te pasa esto?
-          </span>
-          <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-balance">
-            Esta guía es para ti si…
-          </h2>
-        </div>
-
-        <ul className="flex flex-col gap-3">
+    <section className="relative z-10 bg-paper rounded-t-[25px] pt-14 pb-12 md:py-24 px-6">
+      <div className="max-w-5xl mx-auto md:grid md:grid-cols-[0.8fr_1.2fr] md:gap-16">
+        <h2 className="font-serif text-3xl md:text-4xl font-semibold text-ink text-balance">
+          Esta guía es para ti si…
+        </h2>
+        <ul className="mt-5 md:mt-0 divide-y divide-line">
           {reasons.map((reason) => (
-            <li
-              key={reason}
-              className="flex items-start gap-3 bg-surface border border-line rounded-xl px-5 py-4"
-            >
-              <span className="mt-0.5 w-6 h-6 rounded-full bg-forest flex items-center justify-center flex-shrink-0">
-                <Check size={13} strokeWidth={3} className="text-white" />
-              </span>
-              <span className="text-[15px] font-medium text-ink">{reason}</span>
+            <li key={reason} className="flex items-start gap-3.5 py-3.5 md:first:pt-0">
+              <Check
+                size={20}
+                strokeWidth={2.75}
+                aria-hidden="true"
+                className="mt-1 text-forest flex-shrink-0"
+              />
+              <span className="text-[17px] leading-snug text-ink">{reason}</span>
             </li>
           ))}
         </ul>

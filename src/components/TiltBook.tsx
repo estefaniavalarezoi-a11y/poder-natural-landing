@@ -28,7 +28,7 @@ export default function TiltBook() {
       >
         <div
           ref={tiltRef}
-          className="relative w-[min(320px,82vw)] sm:w-[420px] lg:w-[600px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
+          className="relative w-[min(320px,82vw)] short:w-[210px] sm:w-[420px] lg:w-[600px] [transform-style:preserve-3d] transition-transform duration-200 ease-out"
           style={{ transform: RESTING }}
         >
           <div className="absolute inset-x-4 inset-y-6 -z-10 rounded-full bg-accent/20 blur-3xl" />

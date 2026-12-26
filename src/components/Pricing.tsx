@@ -1,6 +1,7 @@
 import { Check, Gift, LockKeyhole, ShieldCheck } from 'lucide-react';
 import BuyButton from './BuyButton';
 import { PRICE_NOTE } from '../lib/constants';
+import { LOCAL_PRICE } from '../lib/localPrice';
 
 const recap = [
   { text: 'eBook El Poder de lo Natural: 20 recetas y hoja de ruta de 7 días' },
@@ -45,7 +46,7 @@ export default function Pricing() {
         <p className="text-sm text-ink-soft mt-2">
           Al aprobarse tu pago recibes el acceso por correo, y es de por vida.
         </p>
-        <p className="text-sm text-ink-faint mt-2 leading-snug">{PRICE_NOTE}</p>
+        <p className="text-sm text-ink-soft mt-2 leading-snug">{LOCAL_PRICE?.note ?? PRICE_NOTE}</p>
       </div>
 
       <div className="max-w-md mx-auto mt-8 flex items-start gap-4 px-2">

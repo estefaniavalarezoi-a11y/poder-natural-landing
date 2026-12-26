@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      screens: {
+        // Celulares pequeños o con la barra de Facebook/Instagram encima.
+        short: { raw: '(max-height: 720px) and (max-width: 1023px)' },
+      },
       fontFamily: {
         serif: ['Fraunces', 'Georgia', 'serif'],
         sans: ['"Source Sans 3"', 'ui-sans-serif', 'system-ui', 'sans-serif'],

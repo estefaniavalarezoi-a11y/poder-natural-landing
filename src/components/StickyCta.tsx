@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import BuyButton from './BuyButton';
+import { LOCAL_PRICE } from '../lib/localPrice';
 
 const HIDE_WHEN_VISIBLE = ['hero', 'precio', 'empezar', 'footer'];
 
@@ -42,7 +43,9 @@ export default function StickyCta() {
         <div className="leading-tight">
           <span className="font-serif text-xl font-bold text-forest-dark">$17&nbsp;USD</span>
           <span className="block text-[13px] font-semibold text-accent-dark">3 eBooks, 2 son gratis</span>
-          <span className="block text-xs text-ink-faint">+ impuestos según país</span>
+          <span className="block text-[13px] text-ink-soft">
+            {LOCAL_PRICE?.amount ?? '+ impuestos según país'}
+          </span>
         </div>
         <BuyButton tabIndex={show ? 0 : -1} className="flex-shrink-0 px-5 py-3.5 text-base" />
       </div>

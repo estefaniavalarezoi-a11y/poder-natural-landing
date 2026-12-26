@@ -1,5 +1,6 @@
 import bookScene from '../assets/book-scene.webp';
 import BuyButton from './BuyButton';
+import { LOCAL_PRICE } from '../lib/localPrice';
 
 export default function FinalCta() {
   return (
@@ -17,6 +18,8 @@ export default function FinalCta() {
             <span className="font-serif text-3xl font-bold text-white">$17 USD</span>
             <span className="text-white/85 text-base">pago único por los 3 eBooks</span>
           </div>
+
+          {LOCAL_PRICE && <p className="text-white text-base font-medium mt-1">{LOCAL_PRICE.line}</p>}
 
           <BuyButton className="mt-6 w-full sm:w-auto px-7 py-4 text-lg" />
         </div>

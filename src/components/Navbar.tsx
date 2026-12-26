@@ -13,7 +13,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="absolute top-6 left-1/2 -translate-x-1/2 z-50">
+    <div className="absolute top-6 short:top-2 left-1/2 -translate-x-1/2 z-50">
       <div className="bg-white rounded-full shadow-lg pl-5 pr-1.5 py-0.5 flex items-center gap-4">
         <span className="font-serif text-base sm:text-lg font-semibold tracking-tight text-ink whitespace-nowrap">
           Poder Natural
